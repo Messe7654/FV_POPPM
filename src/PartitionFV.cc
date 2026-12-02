@@ -14,7 +14,7 @@ struct result {
   int occurs;
 };
 
-result OPART_RK(const std::vector<int>& T, const std::vector<int>&P) {
+result PartitionFV(const std::vector<int>& T, const std::vector<int>&P) {
   if (P.empty() || T.size() < P.size()) {
     return {0, 0, 0, 0, 0};
   }
@@ -133,9 +133,9 @@ int main(int argc, char* argv[]) {
         candidates,
         false_positive,
         occur
-        ] = OPART_RK(T, P);
+        ] = PartitionFV(T, P);
 
-  std::cout << "{\"implementation\":\"rk\""
+  std::cout << "{\"implementation\":\"PartitionFV\""
             << ",\"total_time\":" << preprocessing_time + search_time
             << ",\"candidates\":" << candidates
             << ",\"occurs\":" << occur

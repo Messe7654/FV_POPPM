@@ -58,7 +58,7 @@ template <
   std::ranges::range_value_t<Text>,
   std::ranges::range_value_t<Pattern>
 >
-result OPART_Z(const Text& T, const Pattern&P) {
+result PartitionZ(const Text& T, const Pattern&P) {
   std::chrono::system_clock::time_point start, end;
   int64_t preprocessing_time, search_time;
 
@@ -127,9 +127,9 @@ int main(int argc, char* argv[]) {
   auto P = read_vector_from_stream(std::cin);
 
   auto [preprocessing_time, search_time, occurs] =
-      ksc::oppm::OPART_Z(T, P);
+      ksc::oppm::PartitionZ(T, P);
   
-  std::cout << "{\"implementation\":\"z\""
+  std::cout << "{\"implementation\":\"PartitionZ\""
             << ",\"total_time\":" << preprocessing_time + search_time
             << ",\"candidates\":null"
             << ",\"occurs\":" << occurs
