@@ -1,4 +1,4 @@
-# Order-preserving pattern matching with partition
+# A Filter-Verification Algorithm for Partitioned Order-Preserving Pattern Matching
 
 This repository contains the `PartitionZ` and `PartitionFV` implementations and their experiment inputs.
 
