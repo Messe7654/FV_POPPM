@@ -1,0 +1,5 @@
+1분 샘플링 속도로 거의 4년 동안 한 가구의 전기 소비량 중 Voltage 값.
+https://archive.ics.uci.edu/dataset/235
+
+|T|=2049280
+|P|={6,8,10,12,14}

@@ -1,0 +1,6 @@
+기상청 기상자료개방포털의 해양기상부이에서 얻은 인천 연안 수온 관측 자료.
+https://data.kma.go.kr/data/sea/selectBuoyRltmList.do?pgmNo=52#
+원자료 다운로드 시 무료 회원가입 및 로그인 필요.
+
+|T|=15890
+|P|={6,8,10,12,14}
